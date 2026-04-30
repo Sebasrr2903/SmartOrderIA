@@ -1,0 +1,7 @@
+**Orden:**
+
+- Nombre del cliente: Fernando Pérez
+- Hamburguesa doble: 3000 colones
+- Papas fritas: 1100 colones
+
+**Total: 4100 colones**

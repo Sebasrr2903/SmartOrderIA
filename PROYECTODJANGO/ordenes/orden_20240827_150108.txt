@@ -1,0 +1,9 @@
+**Orden de Alexandra:**
+
+- Hamburguesa: Precio a confirmar
+- Papas con queso: 1500 colones
+- Refresco: 1000 colones (si decides agregarlo)
+
+**Precio total: A confirmar**
+
+Por favor, confirma el tipo de hamburguesa para completar la orden.

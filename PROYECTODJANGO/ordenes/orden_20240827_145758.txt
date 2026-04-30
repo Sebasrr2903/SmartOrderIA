@@ -1,0 +1,7 @@
+**Orden:**
+
+- Nombre del Cliente: Juan
+- Hamburguesa Clásica: 2500 colones
+- Coca-Cola: 1000 colones
+
+**Total: 3500 colones**

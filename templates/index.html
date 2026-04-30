@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    
+    <title>SmartOrderIA</title>
+</head>
+<body class="body">
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-transparent">
+        <div class="container-fluid" style="padding-left: 6%; padding-right: 6%;">
+            <h2 class="title">SmartOrderIA</h2>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" style="color: #d4d4d4;" aria-current="page" href="{% url 'home' %}">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" style="color: #d4d4d4;" aria-current="page" href="{% url 'index' %}">Ordenar</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- IA -->
+    <div class="main">
+        <h1 class="text">¡Inicia tu Pedido!</h1>
+        <p class="text">Presiona "Ordenar" cada que quieras hablar y para finalizar la orden di "Orden completa"</p>
+        
+        <div class="circle-container">
+            <div class="circle-3d"></div>
+        </div>
+        
+        <div class="d-flex justify-content-center align-items-center" style="padding-top: 25px;">
+            <button id="start-record-btn" class="btn btn-success" style="margin-right:10px; background-color: #28a745; border-radius: 50px; padding: 15px 20px; box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); transition: transform 0.3s;" onmouseover="this.style.transform='scale(1.1)';" onmouseout="this.style.transform='scale(1)';">Ordenar</button>
+            <button id="reset-order-btn" class="btn btn-danger" style="background-color: #dc3545; border-radius: 50px; padding: 15px 20px; box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2); transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#c82333';" onmouseout="this.style.backgroundColor='#dc3545';">Reiniciar</button>
+        </div>
+
+        <div class="card bg-dark cardIA">
+            <div class="card-body" style="color: #d4d4d4;">
+                <p id="order-text" class="order-text"></p> 
+                {% load static %}
+                <script src="{% static 'processOrder.js' %}"></script>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-center text-lg-start">
+        <div class="text-center p-3" style="color: #d4d4d4;">
+            © 2024 Copyright:
+            SmartOrderIA Comidas Rápidas
+        </div>
+    </footer>
+
+</body>
+</html>
